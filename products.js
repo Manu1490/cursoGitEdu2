@@ -3,8 +3,8 @@ import protoTyoes from 'prop-types'
 
 export const productos = props => {
     return (
-        <div
-        >
+        <div>
+            Genero un conflicto
         </div>
     )
 }
